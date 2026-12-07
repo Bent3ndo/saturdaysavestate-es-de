@@ -1,0 +1,258 @@
+<themeCapabilities>
+    <themeName>Saturday Save State</themeName>
+    <aspectRatio>16:9</aspectRatio>
+    <aspectRatio>16:10</aspectRatio>
+    <aspectRatio>4:3</aspectRatio>
+    <aspectRatio>5:4</aspectRatio>
+    <aspectRatio>8:7</aspectRatio>
+    <aspectRatio>1:1</aspectRatio>
+    <aspectRatio>19.5:9</aspectRatio>
+    <aspectRatio>21:9</aspectRatio>
+
+    <colorScheme name="sprinkles">
+        <label>Sprinkles</label>
+    </colorScheme>
+    <colorScheme name="poolside">
+        <label>Poolside</label>
+    </colorScheme>
+    <colorScheme name="memphis">
+        <label>Memphis</label>
+    </colorScheme>
+    <colorScheme name="afterdark">
+        <label>After Dark</label>
+    </colorScheme>
+
+    <variant name="menu-tracklist">
+        <label>Menu - Track List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="menu-coverflow">
+        <label>Menu - Cover Flow</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>menu-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="menu-gallery">
+        <label>Menu - Gallery</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>menu-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="menu-coverlist">
+        <label>Menu - Cover List</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>menu-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="menu-comic">
+        <label>Menu - Comic Strip</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>menu-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="menu-tv">
+        <label>Menu - TV &amp; Marquee</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>screenshot, titlescreen</mediaType>
+            <useVariant>menu-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="menu-basic">
+        <label>Menu - Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cards-tracklist">
+        <label>Cards - Track List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cards-coverflow">
+        <label>Cards - Cover Flow</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>cards-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cards-gallery">
+        <label>Cards - Gallery</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>cards-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cards-coverlist">
+        <label>Cards - Cover List</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>cards-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cards-comic">
+        <label>Cards - Comic Strip</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>cards-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cards-tv">
+        <label>Cards - TV &amp; Marquee</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>screenshot, titlescreen</mediaType>
+            <useVariant>cards-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cards-basic">
+        <label>Cards - Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cardgrid-tracklist">
+        <label>Card Grid - Track List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="cardgrid-coverflow">
+        <label>Card Grid - Cover Flow</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>cardgrid-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cardgrid-gallery">
+        <label>Card Grid - Gallery</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>cardgrid-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cardgrid-coverlist">
+        <label>Card Grid - Cover List</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>cardgrid-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cardgrid-comic">
+        <label>Card Grid - Comic Strip</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>cardgrid-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cardgrid-tv">
+        <label>Card Grid - TV &amp; Marquee</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>screenshot, titlescreen</mediaType>
+            <useVariant>cardgrid-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="cardgrid-basic">
+        <label>Card Grid - Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="hero-tracklist">
+        <label>Hero - Track List</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="hero-coverflow">
+        <label>Hero - Cover Flow</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>hero-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="hero-gallery">
+        <label>Hero - Gallery</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>hero-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="hero-coverlist">
+        <label>Hero - Cover List</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>cover</mediaType>
+            <useVariant>hero-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="hero-comic">
+        <label>Hero - Comic Strip</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>miximage, screenshot</mediaType>
+            <useVariant>hero-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="hero-tv">
+        <label>Hero - TV &amp; Marquee</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>screenshot, titlescreen</mediaType>
+            <useVariant>hero-basic</useVariant>
+        </override>
+    </variant>
+    <variant name="hero-basic">
+        <label>Hero - Basic List</label>
+        <selectable>true</selectable>
+    </variant>
+
+    <transitions name="saturday">
+        <label>Saturday Save State</label>
+        <selectable>true</selectable>
+        <systemToSystem>instant</systemToSystem>
+        <systemToGamelist>fade</systemToGamelist>
+        <gamelistToGamelist>instant</gamelistToGamelist>
+        <gamelistToSystem>fade</gamelistToSystem>
+        <startupToSystem>fade</startupToSystem>
+        <startupToGamelist>fade</startupToGamelist>
+    </transitions>
+    <transitions name="instantSaturday">
+        <label>Instant</label>
+        <selectable>true</selectable>
+        <systemToSystem>instant</systemToSystem>
+        <systemToGamelist>instant</systemToGamelist>
+        <gamelistToGamelist>instant</gamelistToGamelist>
+        <gamelistToSystem>instant</gamelistToSystem>
+        <startupToSystem>instant</startupToSystem>
+        <startupToGamelist>instant</startupToGamelist>
+    </transitions>
+</themeCapabilities>

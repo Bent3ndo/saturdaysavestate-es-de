@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<defs><pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="8" cy="8" r="3.4" fill="#FF2E88" opacity="0.55"/></pattern></defs><polygon points="22.0,26.0 1000.0,14.0 994.0,600.0 12.0,590.0" fill="#1A1030" /><polygon points="0.0,10.0 984.0,0.0 980.0,584.0 6.0,576.0" fill="#FFFFFF" stroke="#1A1030" stroke-width="10" stroke-linejoin="round"/><polygon points="640.0,6.0 979.0,3.0 976.0,300.0" fill="url(#d)" />
+</svg>
